@@ -175,3 +175,10 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Embergrid — turn-based tactics on a 10x8 grid: four heroes, five ash-host
+// foes and the boss Vargath. Every strike is forecast before it is committed:
+// movement range, attack ring, damage, hit chance and counter are shown first,
+// terrain cover and high ground change the numbers, and each class carries one
+// signature ability (Shield Bash, Pinning Shot, Ember Nova, Mend).
+export const EMBERGRID_TITLE = "Embergrid";
