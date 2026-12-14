@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embergrid — turn-based tactics</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header id="banner">
+  <h1>🔥 EMBERGRID</h1>
+  <p id="objective">Defeat Vargath and his ash-host. If every hero falls, the ember dies.</p>
+  <div id="round-label">Round 1 · Your turn</div>
+</header>
+<main id="layout">
+  <section id="board-wrap">
+    <canvas id="board" width="720" height="576"></canvas>
+    <div id="controls">
+      <button id="btn-ability" disabled>✦ Ability</button>
+      <button id="btn-wait" disabled>⏳ Wait</button>
+      <button id="btn-end">▶ End Turn</button>
+      <button id="btn-new">↻ New Battle</button>
+    </div>
+    <p id="keys">Mouse: select · move · strike &nbsp;|&nbsp; Arrows/WASD + Enter &nbsp;|&nbsp;
+      Q ability · Space wait · E end turn · Esc cancel · R restart</p>
+  </section>
+  <aside id="sidebar">
+    <h2>Turn Order</h2>
+    <div id="turn-order"></div>
+    <h2>Unit</h2>
+    <div id="unit-card"></div>
+    <h2>Battle Log</h2>
+    <div id="log"></div>
+    <h2>Terrain</h2>
+    <div id="legend">
+      <div><span class="sw forest"></span>Emberwood — 20% cover, slow</div>
+      <div><span class="sw ruin"></span>Broken Ruin — 25% cover</div>
+      <div><span class="sw hill"></span>Cinder Hill — +2 ATK, 10% cover</div>
+      <div><span class="sw water"></span>Meltwater — impassable</div>
+      <div><span class="sw bridge"></span>Stone Bridge — the crossing</div>
+    </div>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
